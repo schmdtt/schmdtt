@@ -19,7 +19,7 @@
 
 ---
 
-## 👤 О себе / About
+## 👤 About
 
 ```python
 class Developer:
@@ -32,7 +32,7 @@ class Developer:
 
 ---
 
-## 🛠 Стек / Stack
+## 🛠 Stack
 
 <div align="center">
 
@@ -46,7 +46,7 @@ class Developer:
 
 ---
 
-## 🔍 Направления / Focus Areas
+## 🔍 Focus Areas
 
 ```
 ┌─────────────────────────────────────────┐
@@ -58,6 +58,25 @@ class Developer:
 ```
 
 ---
+
+## 🚀 Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [NotifyEdge](https://github.com/schmdtt/NotifyEdge) | Telegram reminder bot — flexible scheduling, multi-user, admin panel · [@NotifyEdge_bot](https://t.me/NotifyEdge_bot) | Python, aiogram, SQLite |
+| [alice-telegram-bot](https://github.com/schmdtt/alice-telegram-bot) | Controls Yandex Alice speakers over local network via WebSocket, no cloud | Python, aiogram, aiohttp |
+
+---
+
+## 📊 Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=schmdtt&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=ffffff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=schmdtt&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=ffffff)
+
+</div>
 
 ---
 
